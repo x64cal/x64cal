@@ -20,9 +20,12 @@ I work nights as a **CNA**, I'm starting **EMT** in the spring, and I'm headed f
 
 | | |
 |---|---|
+| 🚑 **[NREMT Quiz](https://github.com/x64cal/nremt-quiz)** | 100 EMT exam questions across all five domains, a memory hook on each, plus the classic EMS mnemonics. [Live »](https://x64cal.github.io/nremt-quiz/) |
+| 📈 **[ECG Rhythm Trainer](https://github.com/x64cal/ecg-trainer)** | Practice reading rhythm strips with a live rolling monitor trace. [Live »](https://x64cal.github.io/ecg-trainer/) |
 | 🏋️ **[Ironlog](https://github.com/x64cal/ironlog)** | An open-source training and nutrition log. On-device, no account. [Live »](https://x64cal.github.io/ironlog/) |
-| 📈 **[ECG Rhythm Trainer](https://github.com/x64cal/ecg-trainer)** | Practice reading rhythm strips with a live rolling trace. [Live »](https://x64cal.github.io/ecg-trainer/) |
-| 🌐 **Portfolio** | Where the medicine and the code both live. [calvin »](https://x64cal.github.io/calvin-site/) |
+| 🌐 **[Portfolio](https://github.com/x64cal/calvin-site)** | Where the medicine and the code both live. [calvin »](https://x64cal.github.io/calvin-site/) |
+
+Also building two native macOS apps in SwiftUI (private for now): **Hydra**, an encryption and dev toolkit (OpenPGP, hashing, network, Python), and **Tally**, a local-first budget and income tracker.
 
 ## 🧰 Tools of the trade
 
