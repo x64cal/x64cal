@@ -1,0 +1,33 @@
+<h1 align="center">Hey, I'm Calvin 👋</h1>
+
+<p align="center">
+🫀 Future ER nurse &nbsp;·&nbsp; 💻 Grew up reverse engineering &nbsp;·&nbsp; 🚑 EMT in the spring
+</p>
+
+---
+
+I work nights as a **CNA**, I'm starting **EMT** in the spring, and I'm headed for **nursing** and eventually the ER. I also taught myself to code as a kid, got deep into reverse engineering and low-level memory work, and never stopped tinkering. My whole thing is the overlap: **the people who understand both the medicine and the machines are the ones who get to build the tools the ER actually needs.** I plan to be one of them.
+
+## 🔐 Why I care about security in healthcare
+
+> Cyber attacks on hospitals aren't abstract, they're tragic. When a hospital gets hit, the people in the beds are the ones who pay. That's why **operational security and proper network architecture for medical equipment isn't optional**.
+>
+> Picture a floor where the infusion pumps and the patient monitors sit on the same flat, unsegmented network as everything else, still running default passwords and years-old unpatched firmware. An intruder who got a foothold wouldn't have to touch a single patient to do real harm. They could silence the alarms that call a nurse when a rhythm goes bad, or push past the safety limits that keep a pump in check.
+>
+> The fix is the boring, unglamorous stuff: **segment the networks, kill the default credentials, patch the gear, and treat every device on the floor as something worth defending.** I want to be someone who understands both sides well enough to help close those gaps.
+
+## 🛠️ What I've built
+
+| | |
+|---|---|
+| 🏋️ **[Ironlog](https://github.com/x64cal/ironlog)** | An open-source training and nutrition log. On-device, no account. [Live »](https://x64cal.github.io/ironlog/) |
+| 📈 **[ECG Rhythm Trainer](https://github.com/x64cal/ecg-trainer)** | Practice reading rhythm strips with a live rolling trace. [Live »](https://x64cal.github.io/ecg-trainer/) |
+| 🌐 **Portfolio** | Where the medicine and the code both live. [calvin »](https://x64cal.github.io/calvin-site/) |
+
+## 🧰 Tools of the trade
+
+`Python` · `C++` · `Swift` · `JavaScript` · `x86/x64 assembly` · `Linux` · `Git` · `Ghidra / IDA / x64dbg`
+
+---
+
+<p align="center"><i>CNA → RN → the ER. Medicine meets machines. ⚕️💻</i></p>
