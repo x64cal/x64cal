@@ -26,7 +26,7 @@ I'm a **paramedic and nursing student**. I already have my **CNA** and work nigh
 | 🧮 **[Med Math Trainer](https://github.com/x64cal/med-math)** | Endless dosage and drip math problems with worked solutions and live calculators. [Live »](https://x64cal.github.io/med-math/) |
 | 📈 **[ECG Rhythm Trainer](https://github.com/x64cal/ecg-trainer)** | Practice reading rhythm strips with a live rolling monitor trace. [Live »](https://x64cal.github.io/ecg-trainer/) |
 | 🏋️ **[Ironlog](https://github.com/x64cal/ironlog)** | An open-source training and nutrition log. On-device, no account. [Live »](https://x64cal.github.io/ironlog/) |
-| 🌐 **[Portfolio](https://github.com/x64cal/calvin-site)** | Where the medicine and the code both live. [calvin »](https://x64cal.github.io/calvin-site/) |
+| 🌐 **[Portfolio](https://github.com/x64cal/x64cal.github.io)** | Where the medicine and the code both live. [x64cal.github.io »](https://x64cal.github.io/) |
 
 Also building two native macOS apps in SwiftUI (private for now): **Hydra**, an encryption and dev toolkit (OpenPGP, hashing, network, Python), and **Tally**, a local-first budget and income tracker.
 
