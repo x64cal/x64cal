@@ -1,12 +1,12 @@
 <h1 align="center">Hey, I'm Calvin 👋</h1>
 
 <p align="center">
-🫀 Future ER nurse &nbsp;·&nbsp; 💻 Grew up reverse engineering &nbsp;·&nbsp; 🚑 EMT in the spring
+🚑 Paramedic and nursing student &nbsp;·&nbsp; 🫀 Future ER nurse &nbsp;·&nbsp; 💻 Grew up reverse engineering
 </p>
 
 ---
 
-I work nights as a **CNA**, I'm starting **EMT** in the spring, and I'm headed for **nursing** and eventually the ER. I also taught myself to code as a kid, got deep into reverse engineering and low-level memory work, and never stopped tinkering. My whole thing is the overlap: **the people who understand both the medicine and the machines are the ones who get to build the tools the ER actually needs.** I plan to be one of them.
+I'm a **paramedic and nursing student**. I already have my **CNA** and work nights in long-term care, I start EMT in the spring on the way to paramedic, and I'm headed for **nursing** and eventually the ER. I also taught myself to code as a kid, got deep into reverse engineering and low-level memory work, and never stopped tinkering. My whole thing is the overlap: **the people who understand both the medicine and the machines are the ones who get to build the tools the ER actually needs.** I plan to be one of them.
 
 ## 🔐 Why I care about security in healthcare
 
@@ -20,7 +20,10 @@ I work nights as a **CNA**, I'm starting **EMT** in the spring, and I'm headed f
 
 | | |
 |---|---|
-| 🚑 **[NREMT Quiz](https://github.com/x64cal/nremt-quiz)** | 100 EMT exam questions across all five domains, a memory hook on each, plus the classic EMS mnemonics. [Live »](https://x64cal.github.io/nremt-quiz/) |
+| 🚑 **[NREMT Quiz](https://github.com/x64cal/nremt-quiz)** | About 150 EMT and Paramedic exam questions across all five domains, reworded every time, a memory hook on each, plus the classic EMS mnemonics. [Live »](https://x64cal.github.io/nremt-quiz/) |
+| 🩺 **[CNA Quiz](https://github.com/x64cal/cna-quiz)** | Nurse aide exam practice across five skill areas, with an LPN hint button on every question. [Live »](https://x64cal.github.io/cna-quiz/) |
+| 💊 **[EMS Drug Deck](https://github.com/x64cal/ems-drugs)** | Flashcards and a quiz for 25 must-know EMS and paramedic drugs. [Live »](https://x64cal.github.io/ems-drugs/) |
+| 🧮 **[Med Math Trainer](https://github.com/x64cal/med-math)** | Endless dosage and drip math problems with worked solutions and live calculators. [Live »](https://x64cal.github.io/med-math/) |
 | 📈 **[ECG Rhythm Trainer](https://github.com/x64cal/ecg-trainer)** | Practice reading rhythm strips with a live rolling monitor trace. [Live »](https://x64cal.github.io/ecg-trainer/) |
 | 🏋️ **[Ironlog](https://github.com/x64cal/ironlog)** | An open-source training and nutrition log. On-device, no account. [Live »](https://x64cal.github.io/ironlog/) |
 | 🌐 **[Portfolio](https://github.com/x64cal/calvin-site)** | Where the medicine and the code both live. [calvin »](https://x64cal.github.io/calvin-site/) |
@@ -33,4 +36,4 @@ Also building two native macOS apps in SwiftUI (private for now): **Hydra**, an 
 
 ---
 
-<p align="center"><i>CNA → RN → the ER. Medicine meets machines. ⚕️💻</i></p>
+<p align="center"><i>CNA → Paramedic → RN → the ER. Medicine meets machines. ⚕️💻</i></p>
