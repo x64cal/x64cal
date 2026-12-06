@@ -22,6 +22,7 @@ I'm a **paramedic and nursing student**. I already have my **CNA** and work nigh
 |---|---|
 | 🚑 **[NREMT Quiz](https://github.com/x64cal/nremt-quiz)** | About 150 EMT and Paramedic exam questions across all five domains, reworded every time, a memory hook on each, plus the classic EMS mnemonics. [Live »](https://x64cal.github.io/nremt-quiz/) |
 | 📋 **[CareChart](https://github.com/x64cal/carechart)** | Offline point-of-care charting demo for long-term care: Section GG ADLs, bowel and bladder, skin, behaviors, therapy, wheelchair. [Live »](https://x64cal.github.io/carechart/) |
+| 📝 **[NCLEX Quiz](https://github.com/x64cal/nclex-quiz)** | NCLEX-RN prep: 175 questions across every client needs area, select all that apply, a lab values drill, and the big mnemonics. [Live »](https://x64cal.github.io/nclex-quiz/) |
 | 🫀 **[A&P Quiz](https://github.com/x64cal/ap-quiz)** | Anatomy & physiology across every body system, reworded every time, with mnemonics and a heart blood flow drill. [Live »](https://x64cal.github.io/ap-quiz/) |
 | 🩺 **[CNA Quiz](https://github.com/x64cal/cna-quiz)** | Nurse aide exam practice across five skill areas, with an LPN hint button on every question. [Live »](https://x64cal.github.io/cna-quiz/) |
 | 💊 **[EMS Drug Deck](https://github.com/x64cal/ems-drugs)** | Flashcards and a quiz for 25 must-know EMS and paramedic drugs. [Live »](https://x64cal.github.io/ems-drugs/) |
